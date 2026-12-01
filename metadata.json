@@ -1,0 +1,6 @@
+{
+  "name": "NEON PATH – MIND BREAKER",
+  "description": "A futuristic directional path-tracing maze puzzle game with 6 unique modes, 50+ handcrafted-feel procedural levels, daily challenges, boosters, and unlockable neon themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
